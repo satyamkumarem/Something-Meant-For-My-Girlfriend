@@ -1,5 +1,7 @@
 # Unit IV: Inheritance
 
+[← Back to README](../README.md) | [Practice Questions](./02-Inheritance-Practice.md)
+
 ## Key Ideas
 Inheritance creates derived classes from base classes. It enables code reuse and polymorphism. Common forms include single, multiple, multilevel, hierarchical, and hybrid inheritance.
 

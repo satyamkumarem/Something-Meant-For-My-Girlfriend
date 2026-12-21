@@ -1,5 +1,7 @@
 # Practice: Templates
 
+[← Back to README](../README.md) | [Concept Notes](./02-Templates-Concept.md)
+
 ## Questions
 1. Write a function template `swapValues`.
 2. Write a generic `Array<T, N>` class with `get`, `set`, and `size`.

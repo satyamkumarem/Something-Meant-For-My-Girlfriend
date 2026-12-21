@@ -1,5 +1,7 @@
 # Practice: Dynamic Memory
 
+[← Back to README](../README.md) | [Concept Notes](./01-Dynamic-Memory-Concept.md)
+
 ## Questions
 1. Allocate and delete one integer.
 2. Allocate an integer array using user input for size.

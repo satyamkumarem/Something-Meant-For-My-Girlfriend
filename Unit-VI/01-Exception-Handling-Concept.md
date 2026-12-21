@@ -1,5 +1,7 @@
 # Unit VI: Exception Handling
 
+[← Back to README](../README.md) | [Practice Questions](./01-Exception-Handling-Practice.md)
+
 ## Key Ideas
 Exceptions separate error detection from error handling. `throw` raises an exception, `try` contains code that may throw, and `catch` handles a matching type.
 

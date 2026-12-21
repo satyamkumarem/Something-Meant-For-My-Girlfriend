@@ -1,0 +1,23 @@
+# this Pointer
+
+[← Back to README](../../README.md) | [Practice](./this-Pointer-Practice.md)
+
+## Concept
+this Pointer is an important C++ topic covered in Unit II. Understand its purpose, syntax, working, advantages, and a small example before answering viva questions.
+
+## Basic C++ Example
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "this Pointer" << endl;
+}
+```
+
+## Viva Questions
+1. What is this pointer?
+2. Why is this pointer used in C++?
+3. What syntax is used for this pointer?
+4. Give one real-life or programming example of this pointer.
+5. What common mistake should be avoided while using this pointer?

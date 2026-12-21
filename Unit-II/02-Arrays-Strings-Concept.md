@@ -1,5 +1,7 @@
 # Unit II: Arrays, References and Strings
 
+[← Back to README](../README.md) | [Practice Questions](./02-Arrays-Strings-Practice.md)
+
 ## Key Ideas
 An array contains contiguous elements of one type. It decays to a pointer to its first element when passed to a function. A reference is another name for an existing object. A C++ `string` manages dynamic character storage.
 

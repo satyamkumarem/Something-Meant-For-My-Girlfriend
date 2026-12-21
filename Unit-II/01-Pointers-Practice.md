@@ -1,5 +1,7 @@
 # Practice: Pointers
 
+[← Back to README](../README.md) | [Concept Notes](./01-Pointers-Concept.md)
+
 ## Questions
 1. Swap two integers using pointers.
 2. Traverse an integer array using pointer arithmetic.

@@ -1,5 +1,7 @@
 # Unit V: Dynamic Memory Management
 
+[← Back to README](../README.md) | [Practice Questions](./01-Dynamic-Memory-Practice.md)
+
 ## Key Ideas
 Use `new` to allocate and `delete` to release a single object. Use `new[]` and `delete[]` for arrays. Never mix the corresponding forms.
 

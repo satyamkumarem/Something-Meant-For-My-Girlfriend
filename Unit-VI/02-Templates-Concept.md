@@ -1,5 +1,7 @@
 # Unit VI: Class and Function Templates
 
+[← Back to README](../README.md) | [Practice Questions](./02-Templates-Practice.md)
+
 ## Key Ideas
 Templates define generic code parameterized by types or values. Function templates infer arguments; class templates require explicit type arguments, unless deduction applies.
 

@@ -1,5 +1,7 @@
 # Practice: Arrays and Strings
 
+[← Back to README](../README.md) | [Concept Notes](./02-Arrays-Strings-Concept.md)
+
 ## Questions
 1. Read 10 integers, find maximum, minimum, and average.
 2. Reverse an array in place.

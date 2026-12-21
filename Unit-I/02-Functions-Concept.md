@@ -1,5 +1,7 @@
 # Unit I: Functions
 
+[← Back to README](../README.md) | [Practice Questions](./02-Functions-Practice.md)
+
 ## Key Ideas
 - Default parameters appear at the end of a parameter list.
 - Inline functions request expansion into the call site.

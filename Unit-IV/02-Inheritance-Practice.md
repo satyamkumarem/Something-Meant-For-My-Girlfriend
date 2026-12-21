@@ -1,5 +1,7 @@
 # Practice: Inheritance
 
+[← Back to README](../README.md) | [Concept Notes](./02-Inheritance-Concept.md)
+
 ## Questions
 1. Create `Person` and derived `Student`; show protected data access.
 2. Demonstrate multilevel inheritance with `Vehicle`, `Car`, and `ElectricCar`.
