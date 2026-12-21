@@ -1,3 +1,5 @@
+<img width="4388" height="896" alt="Gemini_Generated_Image_6a5fab5084c35033" src="https://github.com/user-attachments/assets/b3c12c79-2a54-401a-9d4f-b9c8a6392ddc" />
+
 # Unit I
 
 - [Concepts and Basics of C++ Programming](./Unit-I/01-OOP-Basics-Concept.md) — [Practice](./Unit-I/01-OOP-Basics-Practice.md)
